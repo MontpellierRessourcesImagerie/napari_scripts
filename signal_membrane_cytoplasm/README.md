@@ -68,7 +68,7 @@ If do not already have napari installed follow these steps:
 
 <dl>
   <dt>image</dt>
-  <dd>The name of the image</dd>*
+  <dd>The name of the image</dd>
   <dt>label</dt>
   <dd>The label of the celle</dd>
   <dt>c_mean_gfp</dt>
