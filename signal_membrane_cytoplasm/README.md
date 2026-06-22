@@ -66,7 +66,7 @@ If do not already have napari installed follow these steps:
 
 ## Results
 
-<dd>
+<dl>
   <dt>image</dt>
   <dd>The name of the image</dd>*
   <dt>label</dt>
@@ -90,4 +90,4 @@ If do not already have napari installed follow these steps:
   <dt>c_area</dt><dd>The area of the inner cell</dd>
   <dt>m_area</dt><dd>The area of the membrane of the cell</dd>
   <dt>diameter</dt><dd>The diameter of the membrane in pixel</dd>
-</dd>
+</dl>
